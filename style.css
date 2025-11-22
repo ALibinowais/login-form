@@ -1,0 +1,241 @@
+/* h1{
+color:red;
+opacity: 0.5;
+font-family:Georgia,system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif ;
+font-size: 100px;
+text-decoration: underline overline dotted blue;
+border-width: 100px;
+border:100px solid green;
+}
+div{
+background-color: rgb(0, 0, 255);
+font-weight: bolder;
+font-size: 50px;
+font-style: oblique;
+
+}
+p{
+line-height: 1000%;
+letter-spacing: 1px;
+word-spacing: 5px;
+vertical-align:middle;
+text-indent: -100px;commet
+text-shadow: 10px 10px 5px red;
+height: 100px;
+width: 200px;
+overflow: scroll;
+}
+p:first-letter{
+    color: rgb(0, 255, 0);
+    font-size: xx-large;
+}
+a{
+text-decoration:wavy line-through;
+font-size: 50px;
+
+}
+@media (max-width:230px) {
+    p{
+        background-color: lightblue;
+    }
+}
+.a1{
+    background-color: sandybrown;
+    width: 250px;
+    height: 250px;
+    display: inline-block;
+    border-radius: 50%;
+}
+.a2{
+    background-color:brown;
+    width: 50px;
+    height: 50px;
+    display: inline-block;
+    border-radius: 49%;
+    margin: 100px;
+} */
+
+/* *{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+}
+
+.wrap{
+    width: 380px;
+    background-color: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.input-row{
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+#inputTask{
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#addBtn{
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task-list{
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.task-set{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.task li{
+    list-style-type: none;
+    font-size: 14px; 
+    word-break: break-word;
+}
+
+.icons button{
+    margin-left: 6px;
+    padding: 6px 8px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.icons button.edit{
+    background-color: #e6f0ff;
+}
+.icons button.del{
+    background-color: #ffe6e6;
+} */
+
+
+
+body {
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.form-container {
+    width: 380px;
+    height: 480px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.button-box {
+    width: 220px;
+    margin: 35px auto;
+    position: relative;
+    box-shadow: 0 0 20px 9px #ff61241f;
+    border-radius: 30px;
+}
+
+.toggle-btn {
+    padding: 10px 30px;
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+    outline: none;
+    position: relative;
+    color: #333;
+}
+
+#btn {
+    top: 0;
+    left: 0;
+    position: absolute;
+    width: 110px;
+    height: 100%;
+    background: linear-gradient(to right, #ff105f, #ffad06);
+    border-radius: 30px;
+    transition: 0.5s;
+}
+
+.input-group {
+    top: 180px;
+    position: absolute;
+    width: 280px;
+    transition: 0.5s;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px 0;
+    margin: 5px 0;
+    border-left: 0;
+    border-top: 0;
+    border-right: 0;
+    border-bottom: 1px solid #999;
+    outline: none;
+    background: transparent;
+}
+
+.submit-btn {
+    width: 85%;
+    padding: 10px 30px;
+    cursor: pointer;
+    display: block;
+    margin: auto;
+    background: linear-gradient(to right, #ff105f, #ffad06);
+    border: 0;
+    outline: none;
+    border-radius: 30px;
+    color: #fff;
+}
+
+.check-box {
+    margin: 30px 10px 30px 0;
+}
+
+span {
+    color: #777;
+    font-size: 12px;
+    bottom: 68px;
+    position: absolute;
+}
+
+#login {
+    left: 50px;
+}
+
+#register {
+    left: 450px;
+}
